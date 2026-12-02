@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g transform="translate(32 32)">
+    <path d="M0 0 L0 -28 A28 28 0 0 1 19.8 -19.8 Z" fill="#E9C44B"/>
+    <path d="M0 0 L19.8 -19.8 A28 28 0 0 1 28 0 Z" fill="#8DBF6A"/>
+    <path d="M0 0 L28 0 A28 28 0 0 1 19.8 19.8 Z" fill="#3E9A74"/>
+    <path d="M0 0 L19.8 19.8 A28 28 0 0 1 0 28 Z" fill="#4AA3C4"/>
+    <path d="M0 0 L0 28 A28 28 0 0 1 -19.8 19.8 Z" fill="#5A73B8"/>
+    <path d="M0 0 L-19.8 19.8 A28 28 0 0 1 -28 0 Z" fill="#9A6BB0"/>
+    <path d="M0 0 L-28 0 A28 28 0 0 1 -19.8 -19.8 Z" fill="#D1605A"/>
+    <path d="M0 0 L-19.8 -19.8 A28 28 0 0 1 0 -28 Z" fill="#E39A4C"/>
+    <circle r="10" fill="#F8FBF9"/>
+  </g>
+</svg>

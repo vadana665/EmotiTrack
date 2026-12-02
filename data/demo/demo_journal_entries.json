@@ -1,0 +1,21 @@
+{
+  "_label": "DEMO DATA - synthetic journal entries written for demonstration. They do not describe any real person.",
+  "entries": [
+    {"days_ago": 27, "content": "I have been feeling stressed about upcoming exams. There is so much to revise and not enough time."},
+    {"days_ago": 26, "content": "I had a relaxing weekend with my friends. We cooked dinner together and laughed a lot."},
+    {"days_ago": 24, "content": "I feel nervous whenever I think about deadlines. The project deadline next week keeps me up at night."},
+    {"days_ago": 22, "content": "Exam revision again today. I am stressed and worried I will not finish the syllabus before the exams."},
+    {"days_ago": 20, "content": "I am grateful my sister called. It was a good day and I felt supported."},
+    {"days_ago": 18, "content": "Another deadline moved closer and I felt overwhelmed. Worried about the project deadline and the pressure from my team."},
+    {"days_ago": 16, "content": "I felt lonely in the evening and a bit sad. I miss home."},
+    {"days_ago": 14, "content": "I was annoyed and frustrated that the group meeting was cancelled again at the last minute."},
+    {"days_ago": 12, "content": "Went for a long walk in the park and felt calm and peaceful afterwards."},
+    {"days_ago": 10, "content": "Stressed about exams again. Mock exam results come out tomorrow and I am anxious about my revision."},
+    {"days_ago": 8, "content": "I am hopeful about the internship interview. Looking forward to it."},
+    {"days_ago": 6, "content": "The project deadline is tomorrow. Nervous and tense, working late to meet the deadline."},
+    {"days_ago": 5, "content": "I felt lonely today and sad. I miss my friends from school."},
+    {"days_ago": 3, "content": "Relaxing evening watching a funny movie with friends. I laughed so much."},
+    {"days_ago": 2, "content": "Final exams start next week. I feel stressed and anxious about revision for the exams."},
+    {"days_ago": 1, "content": "I am proud that I finished the project and met the deadline. Relieved and happy."}
+  ]
+}

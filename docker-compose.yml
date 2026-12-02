@@ -1,0 +1,45 @@
+# EmotiTrack: frontend (nginx) + backend (FastAPI) + database (SQLite on a named volume).
+# Usage: cp .env.example .env && docker compose up --build
+# Frontend: http://localhost:5173   API docs: http://localhost:8000/docs
+
+services:
+  database:
+    # SQLite is file-based; this service owns the persistent volume holding emotitrack.db.
+    image: busybox:1.36
+    command: ["sh", "-c", "mkdir -p /data && chown -R 1000:1000 /data && echo 'SQLite volume ready'"]
+    volumes:
+      - emotitrack-data:/data
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        REQUIREMENTS: ${BACKEND_REQUIREMENTS:-requirements-demo.txt}
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: sqlite:////data/emotitrack.db
+      CORS_ORIGINS: http://localhost:5173,http://127.0.0.1:5173
+    volumes:
+      - emotitrack-data:/data
+    ports:
+      - "8000:8000"
+    depends_on:
+      database:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  emotitrack-data:

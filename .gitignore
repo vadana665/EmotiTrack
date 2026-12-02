@@ -1,0 +1,36 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# Logs and databases
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Model weights and evaluation output
+models/
+*.pt
+*.bin
+*.safetensors
+evaluation/results/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

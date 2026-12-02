@@ -1,0 +1,10 @@
+{
+  "_note": "Verify these contacts for your deployment region before release. Numbers change; keep this file up to date.",
+  "resources": [
+    {"region": "Anywhere", "name": "Local emergency services", "contact": "Call your local emergency number (for example 112 in India and the EU, 911 in the US, 999 in the UK)"},
+    {"region": "India", "name": "Tele-MANAS national tele-mental health helpline", "contact": "14416 or 1-800-891-4416"},
+    {"region": "United States", "name": "988 Suicide & Crisis Lifeline", "contact": "Call or text 988"},
+    {"region": "United Kingdom and Ireland", "name": "Samaritans", "contact": "116 123"},
+    {"region": "International", "name": "Find A Helpline directory", "contact": "https://findahelpline.com"}
+  ]
+}
